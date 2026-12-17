@@ -44,6 +44,7 @@ lazy val hocon = project
       "-unchecked",
       "-Xfatal-warnings",
       "-Xsource:3",
+      "-Xmixin-force-forwarders:false",
     ),
     ideBasePackages := Seq("org.jetbrains.plugins.hocon"),
     intellijPlugins := Seq("com.intellij.java", "com.intellij.java-i18n", "com.intellij.modules.json").map(_.toPlugin),
